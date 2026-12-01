@@ -5,9 +5,9 @@
 移动鼠标，封面上的烫金会随光流转；轻点卡片，它缓缓打开，露出带邮戳、拱形插图和手写祝福的内页；翻开之后，还会不断有小礼物盒从两页之间冒出来。
 
 <p align="center">
-  <img src="screenshots/cover.jpg" width="420" alt="封面：烫金窗光与飘雪" />
+  <img src="cover.jpg" width="420" alt="封面：烫金窗光与飘雪" />
   &nbsp;&nbsp;
-  <img src="screenshots/open.jpg" width="520" alt="翻开后的内页与冒出的礼物" />
+  <img src="open.jpg" width="520" alt="翻开后的内页与冒出的礼物" />
 </p>
 
 ## ✨ 特性
